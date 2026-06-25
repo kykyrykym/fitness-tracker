@@ -1,0 +1,34 @@
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Infrastructure\bin\Debug\net10.0\FitnessTracker.Infrastructure.deps.json
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Infrastructure\bin\Debug\net10.0\FitnessTracker.Infrastructure.runtimeconfig.json
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Infrastructure\bin\Debug\net10.0\FitnessTracker.Infrastructure.dll
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Infrastructure\bin\Debug\net10.0\FitnessTracker.Infrastructure.pdb
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Infrastructure\bin\Debug\net10.0\FitnessTracker.Core.dll
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Infrastructure\bin\Debug\net10.0\FitnessTracker.Core.pdb
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Infrastructure\obj\Debug\net10.0\FitnessTracker.Infrastructure.csproj.AssemblyReference.cache
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Infrastructure\obj\Debug\net10.0\FitnessTracker.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Infrastructure\obj\Debug\net10.0\FitnessTracker.Infrastructure.AssemblyInfoInputs.cache
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Infrastructure\obj\Debug\net10.0\FitnessTracker.Infrastructure.AssemblyInfo.cs
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Infrastructure\obj\Debug\net10.0\FitnessTracker.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Infrastructure\obj\Debug\net10.0\FitnessT.BE40CA3A.Up2Date
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Infrastructure\obj\Debug\net10.0\FitnessTracker.Infrastructure.dll
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Infrastructure\obj\Debug\net10.0\refint\FitnessTracker.Infrastructure.dll
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Infrastructure\obj\Debug\net10.0\FitnessTracker.Infrastructure.pdb
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Infrastructure\obj\Debug\net10.0\FitnessTracker.Infrastructure.genruntimeconfig.cache
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Infrastructure\obj\Debug\net10.0\ref\FitnessTracker.Infrastructure.dll
+D:\FitnessTracker\backend\FitnessTracker.Infrastructure\bin\Debug\net10.0\FitnessTracker.Infrastructure.deps.json
+D:\FitnessTracker\backend\FitnessTracker.Infrastructure\bin\Debug\net10.0\FitnessTracker.Infrastructure.runtimeconfig.json
+D:\FitnessTracker\backend\FitnessTracker.Infrastructure\bin\Debug\net10.0\FitnessTracker.Infrastructure.dll
+D:\FitnessTracker\backend\FitnessTracker.Infrastructure\bin\Debug\net10.0\FitnessTracker.Infrastructure.pdb
+D:\FitnessTracker\backend\FitnessTracker.Infrastructure\bin\Debug\net10.0\FitnessTracker.Core.dll
+D:\FitnessTracker\backend\FitnessTracker.Infrastructure\bin\Debug\net10.0\FitnessTracker.Core.pdb
+D:\FitnessTracker\backend\FitnessTracker.Infrastructure\obj\Debug\net10.0\FitnessTracker.Infrastructure.csproj.AssemblyReference.cache
+D:\FitnessTracker\backend\FitnessTracker.Infrastructure\obj\Debug\net10.0\FitnessTracker.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\FitnessTracker\backend\FitnessTracker.Infrastructure\obj\Debug\net10.0\FitnessTracker.Infrastructure.AssemblyInfoInputs.cache
+D:\FitnessTracker\backend\FitnessTracker.Infrastructure\obj\Debug\net10.0\FitnessTracker.Infrastructure.AssemblyInfo.cs
+D:\FitnessTracker\backend\FitnessTracker.Infrastructure\obj\Debug\net10.0\FitnessTracker.Infrastructure.csproj.CoreCompileInputs.cache
+D:\FitnessTracker\backend\FitnessTracker.Infrastructure\obj\Debug\net10.0\FitnessT.BE40CA3A.Up2Date
+D:\FitnessTracker\backend\FitnessTracker.Infrastructure\obj\Debug\net10.0\FitnessTracker.Infrastructure.dll
+D:\FitnessTracker\backend\FitnessTracker.Infrastructure\obj\Debug\net10.0\refint\FitnessTracker.Infrastructure.dll
+D:\FitnessTracker\backend\FitnessTracker.Infrastructure\obj\Debug\net10.0\FitnessTracker.Infrastructure.pdb
+D:\FitnessTracker\backend\FitnessTracker.Infrastructure\obj\Debug\net10.0\FitnessTracker.Infrastructure.genruntimeconfig.cache
+D:\FitnessTracker\backend\FitnessTracker.Infrastructure\obj\Debug\net10.0\ref\FitnessTracker.Infrastructure.dll

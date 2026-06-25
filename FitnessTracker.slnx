@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="FitnessTracker.API/FitnessTracker.API.csproj" />
+  <Project Path="FitnessTracker.Core/FitnessTracker.Core.csproj" />
+  <Project Path="FitnessTracker.Infrastructure/FitnessTracker.Infrastructure.csproj" />
+</Solution>

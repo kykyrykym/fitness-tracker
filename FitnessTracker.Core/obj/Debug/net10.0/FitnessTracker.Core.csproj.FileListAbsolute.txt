@@ -1,0 +1,22 @@
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Core\bin\Debug\net10.0\FitnessTracker.Core.deps.json
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Core\bin\Debug\net10.0\FitnessTracker.Core.dll
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Core\bin\Debug\net10.0\FitnessTracker.Core.pdb
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Core\obj\Debug\net10.0\FitnessTracker.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Core\obj\Debug\net10.0\FitnessTracker.Core.AssemblyInfoInputs.cache
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Core\obj\Debug\net10.0\FitnessTracker.Core.AssemblyInfo.cs
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Core\obj\Debug\net10.0\FitnessTracker.Core.csproj.CoreCompileInputs.cache
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Core\obj\Debug\net10.0\FitnessTracker.Core.dll
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Core\obj\Debug\net10.0\refint\FitnessTracker.Core.dll
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Core\obj\Debug\net10.0\FitnessTracker.Core.pdb
+D:\Практика 2 курс\fitness-tracker-backend\FitnessTracker.Core\obj\Debug\net10.0\ref\FitnessTracker.Core.dll
+D:\FitnessTracker\backend\FitnessTracker.Core\bin\Debug\net10.0\FitnessTracker.Core.deps.json
+D:\FitnessTracker\backend\FitnessTracker.Core\bin\Debug\net10.0\FitnessTracker.Core.dll
+D:\FitnessTracker\backend\FitnessTracker.Core\bin\Debug\net10.0\FitnessTracker.Core.pdb
+D:\FitnessTracker\backend\FitnessTracker.Core\obj\Debug\net10.0\FitnessTracker.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\FitnessTracker\backend\FitnessTracker.Core\obj\Debug\net10.0\FitnessTracker.Core.AssemblyInfoInputs.cache
+D:\FitnessTracker\backend\FitnessTracker.Core\obj\Debug\net10.0\FitnessTracker.Core.AssemblyInfo.cs
+D:\FitnessTracker\backend\FitnessTracker.Core\obj\Debug\net10.0\FitnessTracker.Core.csproj.CoreCompileInputs.cache
+D:\FitnessTracker\backend\FitnessTracker.Core\obj\Debug\net10.0\FitnessTracker.Core.dll
+D:\FitnessTracker\backend\FitnessTracker.Core\obj\Debug\net10.0\refint\FitnessTracker.Core.dll
+D:\FitnessTracker\backend\FitnessTracker.Core\obj\Debug\net10.0\FitnessTracker.Core.pdb
+D:\FitnessTracker\backend\FitnessTracker.Core\obj\Debug\net10.0\ref\FitnessTracker.Core.dll
