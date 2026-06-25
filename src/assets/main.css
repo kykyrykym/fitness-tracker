@@ -1,0 +1,104 @@
+/* Базовые сбросы */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f7fa;
+  color: #2d3748;
+}
+
+/* Ограничение контента */
+.container-limited {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 10px;
+}
+
+@media (min-width: 600px) {
+  .container-limited {
+    padding: 0 20px;
+  }
+}
+
+@media (min-width: 1600px) {
+  .container-limited {
+    max-width: 1400px;
+  }
+}
+
+/* Мобильные стили */
+@media (max-width: 600px) {
+  .v-container {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
+
+  .v-app-bar .v-container {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
+
+  .v-app-bar-title {
+    font-size: 0.9rem !important;
+  }
+
+  .v-footer {
+    padding: 12px 0 !important;
+  }
+
+  .v-footer .text-caption {
+    font-size: 0.7rem !important;
+  }
+}
+
+/* Стили для карточек */
+.v-card {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.v-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Утилиты */
+.text-truncate {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Анимации */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s;
+}
+
+/* Переопределение стилей Vuetify для футера */
+.v-footer {
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
